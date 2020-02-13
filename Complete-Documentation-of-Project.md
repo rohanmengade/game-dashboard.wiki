@@ -33,6 +33,6 @@ These are to ensure a section of an application meets its design and behaves as 
 
 # Continous Delivery
 
-[Travis](https://travis-ci.com/rohanmengade/game-dashboard.svg?branch=master)
-
 [travis](https://travis-ci.com/rohanmengade/game-dashboard/builds/148098608)
+
+![https://github.com/rohanmengade/game-dashboard/blob/master/Build_Travis_Master.PNG](TravisScreenshot)

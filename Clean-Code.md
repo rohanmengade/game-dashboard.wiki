@@ -9,5 +9,5 @@ Welcome to the Clean Code wiki!
 
 
 Resources:
-https://medium.com/mindorks/how-to-write-clean-code-lessons-learnt-from-the-clean-code-robert-c-martin-9ffc7aef870c
-https://hackernoon.com/how-to-write-clean-code-d557d998bb08
+#https://medium.com/mindorks/how-to-write-clean-code-lessons-learnt-from-the-clean-code-robert-c-martin-9ffc7aef870c
+#https://hackernoon.com/how-to-write-clean-code-d557d998bb08

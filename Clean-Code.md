@@ -5,3 +5,9 @@ Welcome to the Clean Code wiki!
 
 * A function shouldn’t have more than 3 arguments. In this code, it is 1 or 2 arguments.
 
+
+
+
+Resources:
+https://medium.com/mindorks/how-to-write-clean-code-lessons-learnt-from-the-clean-code-robert-c-martin-9ffc7aef870c
+https://hackernoon.com/how-to-write-clean-code-d557d998bb08

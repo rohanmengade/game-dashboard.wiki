@@ -6,20 +6,27 @@ Here Game Dashboard is the final output when an csv file is input to the web pag
 # UML
 UML diagrams basically gives the overview of the project. 
 Anyone who wants to gain insight into a system, UML diagram helps there.
-The use case diagram made is composed of Systems, Actors, use cases and Relationships. A use case is a sequence of steps which defines an interaction between an actor (a person who interacts with the system or an external system) and the system itself. Use case diagrams use the specifications of a use case and model the functional components of a system.
+The use case diagram made is composed of Systems, Actors, Use Cases and Relationships. A use case is a sequence of steps which defines an interaction between an actor (a person who interacts with the system or an external system) and the system itself. Use case diagrams use the specifications of a use case and model the functional components of a system.
 
 [UML](https://github.com/rohanmengade/game-dashboard/blob/master/UML_Use%20case.PNG)
 
 # Metrics
 Sonarqube
 SonarQube analyzes the code for quality areas and presents the results on a website.
+
 [Game-dashboard](http://localhost:9000/dashboard?id=com.game.dashboard%3Agame-dashboard)
 
 # Clean Code Development
-Here in the code necessary clean code is maintained. 
+Here in the code necessary clean code is maintained.
+
 [Clean Code](https://github.com/rohanmengade/game-dashboard/wiki/Clean-Code)
 
 # Build Management Maven
 Build management  of the the project is done with Maven and then pushed it to docker.
 [YML ](https://github.com/rohanmengade/game-dashboard/blob/master/.travis.yml)
 ![Maven](https://github.com/rohanmengade/game-dashboard/blob/master/Maven.PNG)![Maven2](https://github.com/rohanmengade/game-dashboard/blob/master/Maven2.PNG)
+
+# Unit-Tests
+These are to ensure a section of an application meets its design and behaves as intended. Here, the some unit tests written are integrated in build.
+![Unit Tests](https://github.com/rohanmengade/game-dashboard/blob/master/Test1.PNG)
+![Unit Test2](https://github.com/rohanmengade/game-dashboard/blob/master/test2.PNG)

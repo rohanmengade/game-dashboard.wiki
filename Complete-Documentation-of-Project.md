@@ -1,4 +1,4 @@
-# Complete Documentation of GamesDashboard
+[Wiki](README.md)# Complete Documentation of GamesDashboard
 
 Aim: The aim of the project is to get into coding with all necessary points mentioned.
 Here Game Dashboard is the final output when an csv file is input to the web page. The automatic linking of Graphana Dashboard with 3 graphs is the final output.

@@ -5,14 +5,3 @@ Welcome to the Clean Code wiki!
 
 * A function shouldn’t have more than 3 arguments. In this code, it is 1 or 2 arguments.
 
-`public void setId(int id) {
-        this.id = id;
-    }
-
-    public String getGameName() {
-        return gameName;
-    }
-
-    public void setGameName(String gameName) {
-        this.gameName = gameName;
-    }`

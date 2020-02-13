@@ -32,7 +32,8 @@ These are to ensure a section of an application meets its design and behaves as 
 ![Unit Tests](https://github.com/rohanmengade/game-dashboard/blob/master/Test1.PNG)
 
 # Continous Delivery
-
+With continous Delivery, our code is always in a deployable state. That means many users can change it daily. On demand deployments is the main aim of CD.
+With continous delivery higher quality is obtained as well as it is economical. Best products are the output of CD.
 [travis](https://travis-ci.com/rohanmengade/game-dashboard/builds/148098608)
 
 ![TravisScreenshot](https://github.com/rohanmengade/game-dashboard/blob/master/Build_Travis_Master.PNG)

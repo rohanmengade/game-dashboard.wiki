@@ -37,3 +37,22 @@ With continous delivery higher quality is obtained as well as it is economical. 
 [travis](https://travis-ci.com/rohanmengade/game-dashboard/builds/148098608)
 
 ![TravisScreenshot](https://github.com/rohanmengade/game-dashboard/blob/master/Build_Travis_Master.PNG)
+
+# IDE IntelliJ. 
+IDE used is IntelliJ. 
+What are your favourite Key-Shortcuts?
+Shift + F10 --> Run
+Shift + F9 --> Debug
+Ctrl + N --> go to Class
+Ctrl + Shift + N --> go to File
+F9 --> resume program
+Ctrl + F --> Find
+Ctrl + R --> Replace
+Ctrl + N --> open class
+Ctrl + Shift + N --> to open file quickly
+Ctrl + space --> code compilation
+
+
+# DSL
+
+# Functional Programming

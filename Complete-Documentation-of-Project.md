@@ -1,0 +1,15 @@
+# Complete Documentation of GamesDashboard
+
+Aim: The aim of the project is to get into coding with all necessary points mentioned.
+Here Game Dashboard is the final output when an csv file is input to the web page. The automatic linking of Graphana Dashboard with 3 graphs is the final output.
+
+# UML
+UML diagrams basically gives the overview of the project. 
+Anyone who wants to gain insight into a system, UML diagram helps there.
+The use case diagram made is composed of Systems, Actors, use cases and Relationships. A use case is a sequence of steps which defines an interaction between an actor (a person who interacts with the system or an external system) and the system itself. Use case diagrams use the specifications of a use case and model the functional components of a system.
+[UML](https://github.com/rohanmengade/game-dashboard/blob/master/UML_Use%20case.PNG)
+
+# Metrics
+Sonarqube
+SonarQube analyzes the code for quality areas and presents the results on a website.
+[Gamedashboard](http://localhost:9000/dashboard?id=com.game.dashboard%3Agame-dashboard)

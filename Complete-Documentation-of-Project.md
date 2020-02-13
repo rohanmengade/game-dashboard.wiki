@@ -19,7 +19,7 @@ SonarQube analyzes the code for quality areas and presents the results on a webs
 Here in the code necessary clean code is maintained. 
 [Clean Code](https://github.com/rohanmengade/game-dashboard/wiki/Clean-Code)
 
-#Build Management Maven
+# Build Management Maven
 Build management  of the the project is done with Maven and then pushed it to docker.
 [YML ](https://github.com/rohanmengade/game-dashboard/blob/master/.travis.yml)
-![Maven](https://github.com/rohanmengade/game-dashboard/blob/master/Maven.PNG)
+![Maven](https://github.com/rohanmengade/game-dashboard/blob/master/Maven.PNG)![Maven2](https://github.com/rohanmengade/game-dashboard/blob/master/Maven2.PNG)

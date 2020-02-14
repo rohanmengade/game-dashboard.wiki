@@ -60,5 +60,9 @@ Ctrl + space --> code compilation
 
 
 
-#Start of the project
+# Input project Screenshot
 ![Data File Upload](https://github.com/rohanmengade/game-dashboard/blob/master/Start_upload%20file.PNG)
+
+
+# Output Dashboard project Screenshot
+![Dashboard](https://github.com/rohanmengade/game-dashboard/blob/master/Output_Dashboard.PNG)

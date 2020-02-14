@@ -15,6 +15,8 @@ Sonarqube
 SonarQube analyzes the code for quality areas and presents the results on a website.
 
 [Game-dashboard](http://localhost:9000/dashboard?id=com.game.dashboard%3Agame-dashboard)
+Screenshot
+![Screenshot](https://github.com/rohanmengade/game-dashboard/blob/master/Sonarcube_Screenshot.PNG)
 
 # Clean Code Development
 Here in the code necessary clean code is maintained.

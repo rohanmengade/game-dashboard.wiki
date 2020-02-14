@@ -58,7 +58,14 @@ Ctrl + space --> code compilation
 # DSL
 
 # Functional Programming
+Functional programming in Java follows basic concepts such as Functions as first class objects, Pure functions and Higher order functions. 
+Functions as first class objects: means that developer can create an "instance" of a function, as have a variable reference that function instance, just like a reference to a String, Map or any other object. Functions can also be passed as parameters to other functions.
 
+Pure functions:In Pure Function, the execution of the function has no side effects. The return value of the function depends only on the input parameters passed to the function.
+
+A function is a higher order function if :  The function takes one or more functions as parameters or the function returns another function as result.
+
+Functional programming has rules such as No state, No side effects, Immutable variables, Favour recursion over looping.
 
 
 

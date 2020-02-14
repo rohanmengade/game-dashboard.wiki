@@ -13,10 +13,12 @@ The use case diagram made is composed of Systems, Actors, Use Cases and Relation
 # Metrics
 Sonarqube
 SonarQube analyzes the code for quality areas and presents the results on a website.
+Start Sonarqube from locally and then go to http://localhost:9000/dashboard?id=com.game.dashboard%3Agame-dashboard
 
-[Game-dashboard](http://localhost:9000/dashboard?id=com.game.dashboard%3Agame-dashboard)
 Screenshot
 ![Screenshot](https://github.com/rohanmengade/game-dashboard/blob/master/Sonarcube_Screenshot.PNG)
+
+[Game-dashboard](http://localhost:9000/dashboard?id=com.game.dashboard%3Agame-dashboard)
 
 # Clean Code Development
 Here in the code necessary clean code is maintained.

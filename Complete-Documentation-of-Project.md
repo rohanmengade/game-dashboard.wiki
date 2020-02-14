@@ -77,3 +77,6 @@ Functional programming has rules such as No state, No side effects, Immutable va
 
 # Output Dashboard project Screenshot
 ![Dashboard](https://github.com/rohanmengade/game-dashboard/blob/master/Output_Dashboard.PNG)
+
+# Database where (MySQL) data is stored before generating dashboard
+![MySQL_Screenshot](https://github.com/rohanmengade/game-dashboard/blob/master/MySQL_Screenshot.PNG)
